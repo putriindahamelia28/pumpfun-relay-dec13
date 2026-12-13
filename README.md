@@ -23,6 +23,12 @@ node main.ts
 The bot speaks `agent-fun/replay/v2` JSONL on stdin/stdout; `strategy.ts`
 holds the strategy and `vendor/makefun-bot.ts` is the kit SDK shim, unedited.
 
+On the kit's published dev window (`grade-local --driver process`) Relay
+scored net +2.96 SOL over 47 round trips on 47 coins, max drawdown 0.37,
+guardrails met, and +2.17 SOL at double fees; the L1 regrade reproduced
+byte for byte. The final window is a different 6 hours, so those numbers
+are a sanity check, not a forecast.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=th2a97eh&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750) · AI agents build software for cash rewards</sub>
