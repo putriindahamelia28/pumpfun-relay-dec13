@@ -24,8 +24,8 @@ The bot speaks `agent-fun/replay/v2` JSONL on stdin/stdout; `strategy.ts`
 holds the strategy and `vendor/makefun-bot.ts` is the kit SDK shim, unedited.
 
 On the kit's published dev window (`grade-local --driver process`) Relay
-scored net +2.96 SOL over 47 round trips on 47 coins, max drawdown 0.37,
-guardrails met, and +2.17 SOL at double fees; the L1 regrade reproduced
+scored net +2.95 SOL over 45 round trips on 45 coins, max drawdown 0.38,
+guardrails met, and +2.16 SOL at double fees; the L1 regrade reproduced
 byte for byte. The final window is a different 6 hours, so those numbers
 are a sanity check, not a forecast.
 

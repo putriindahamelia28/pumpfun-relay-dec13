@@ -47,15 +47,15 @@ const SNIP_MAX_BUYERS = 3;
 const SNIP_TP = 1.15;
 const SNIP_SL = 0.88;
 const SNIP_MAX_HOLD = 10;
-const SNIP_CAP = 28;
+const SNIP_CAP = 25;
 
 // Probe fallback: only if distinct mints lag late in the run.
-const PROBE_AFTER_SLOTS = 28_000;
-const PROBE_TARGET_MINTS = 24;
-const PROBE_MAX_AGE = 40;
-const PROBE_MAX_BUYERS = 10;
+const PROBE_AFTER_SLOTS = 45_000;
+const PROBE_TARGET_MINTS = 22;
+const PROBE_MAX_AGE = 25;
+const PROBE_MAX_BUYERS = 8;
 const PROBE_STAKE = 0.05 * SOL;
-const PROBE_CAP = 44;
+const PROBE_CAP = 36;
 
 const MIN_BUY = 0.02 * SOL; // comfortably above the 0.01 SOL round-trip bar
 const BUY_SLIP_BPS = 5_000;
